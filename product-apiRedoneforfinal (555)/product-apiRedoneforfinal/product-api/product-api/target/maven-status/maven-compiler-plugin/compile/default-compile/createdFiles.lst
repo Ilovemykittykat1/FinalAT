@@ -1,0 +1,4 @@
+com\example\product_api\ProductApiApplication.class
+com\example\product_api\controller\ProductController.class
+com\example\product_api\repository\ProductRepository.class
+com\example\product_api\model\Product.class
